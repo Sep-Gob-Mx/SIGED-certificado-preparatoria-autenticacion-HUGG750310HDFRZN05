@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-HUGG750310HDFRZN05
+HUGG750310HDFRZN05
